@@ -32,6 +32,17 @@ td {
   vertical-align: top;
 }
 
+// Callout box for a key paragraph in a post: <p class="closing">…</p>
+.closing {
+  margin-block: 40px;
+  padding: 18px 22px;
+  font-size: 16px;
+  line-height: 1.5;
+  background: rgba(255, 204, 0, 0.07);
+  border: 1px solid rgba(255, 204, 0, 0.35);
+  border-radius: 6px;
+}
+
 @media (max-width: 480px) {
   // Give each column enough room to stay readable; the wrapper scrolls if they don't all fit
   th,
