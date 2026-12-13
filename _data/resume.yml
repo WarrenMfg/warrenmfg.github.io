@@ -417,6 +417,12 @@ projects:
 
 publications:
   - {
+      title: Organizational Behavior,
+      org: Udemy,
+      url: https://www.udemy.com/course/influencing-behavior-in-the-21st-century/,
+      description: Course,
+    }
+  - {
       title: 3 Chords,
       org: YouTube,
       url: https://www.youtube.com/watch?v=32va-LZ0VTg,
