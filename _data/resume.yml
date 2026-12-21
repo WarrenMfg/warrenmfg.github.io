@@ -52,12 +52,12 @@ experience:
     dates: 01/2022 – 08/2026
     tech:
       [
-        TypeScript,
-        Node.js,
-        Express.js,
         Python,
         LangGraph,
         FastAPI,
+        TypeScript,
+        Node.js,
+        Express.js,
         Azure,
         Cosmos DB,
         React,
