@@ -360,7 +360,7 @@ education:
     description: Gained hands-on experience in web development, illustration, and photo manipulation.
 
 certifications:
-  - title: Agentic AI (currently pursuing)
+  - title: Agentic AI
     org: Johns Hopkins University
     description: 18-week curriculum focused on RAG, multi-agentic systems, and evaluation of agentic systems.
   - title: Applied Data Science Program
